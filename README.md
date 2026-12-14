@@ -1,13 +1,22 @@
 # AI Inventory Forecaster
+
+## Published time calculator
+
+Measure a stock check for one part, including open orders. The example uses an editable time reduction of 12%. Measure real results in a pilot. The capabilities described under the project concept below are outside the scope of this calculator.
+
+[English](https://ziontechgroup.com/ai-inventory-forecaster/) · [Português](https://ziontechgroup.com/zion-app-network/lab/pt/ai-inventory-forecaster.html) · [Español](https://ziontechgroup.com/zion-app-network/lab/es/ai-inventory-forecaster.html) · [Français](https://ziontechgroup.com/zion-app-network/lab/fr/ai-inventory-forecaster.html) · [Deutsch](https://ziontechgroup.com/zion-app-network/lab/de/ai-inventory-forecaster.html) · [Directory](https://ziontechgroup.com/zion-app-network/projects-en.html#p-ai-inventory-forecaster)
+
+## Project concept
+
 Demand forecasting and replenishment alerts to cut stockouts and overstock.
-Part of the [Zion Tech Group App Network](https://github.com/Zion-support/zion-app-network) — 700+ interconnected AI apps.
+Part of the [Zion Tech Group App Network](https://github.com/Zion-support/zion-app-network).
 
 - 🌐 Live: https://ziontechgroup.com/ai-inventory-forecaster/
 - 💼 Plans & pricing: https://ziontechgroup.com/en/plans/
 - 📞 Discovery call: https://ziontechgroup.com/discovery/
 - 🧰 All tools: https://ziontechgroup.com/tools/
 
-## Features
+### Proposed features
 - SKU-level demand forecasts with seasonality
 - Reorder point & safety stock recommendations
 - Supplier lead-time tracking
